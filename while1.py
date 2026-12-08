@@ -20,11 +20,23 @@
 # print(f"no of digit = {count}")
     
 '''sum of digit'''
-n = int(input("enter the n:"))
-sum = 0
-while(n > 0):
-    r = n % 10
-    sum = sum + r
+# n = int(input("enter the n:"))
+# sum = 0
+# while(n > 0):
+#     r = n % 10
+#     sum = sum + r
     
-print(f"sum of digit = {sum}")
+# print(f"sum of digit = {sum}")
     
+'''reverse the digit'''
+# no = 123
+# sum = 0
+# while(no>0):
+#     r = no % 10
+#     sum = sum*10+r
+
+#     no = no//10
+    
+# print(f"sum of digit = {no}")
+
+
