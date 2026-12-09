@@ -74,3 +74,49 @@ print(f"total amount:{total}")'''
 
 
 ''' function in even odd'''
+# def even_odd():
+#     n = int(input("enter no:"))
+#     if n % 2 == 0:
+#         print("even")
+#     else:
+#         print("odd")
+        
+# even_odd()
+
+'''function in two num which is maximum and min'''
+# def max_min():
+#     a = int(input("enter no:"))
+#     b = int(input("enter no:"))
+#     if a>b :
+#         print("a is greater")
+#     elif b>a:
+#         print(" b is greater")
+        
+#     else :
+#         print("zero")
+        
+# max_min()
+
+'''positive negative'''
+# def pos_neg():
+#     n = int(input("enter n:"))
+#     if n > 0:
+#         print("positive")
+#     elif n < 0:
+#         print("negative")
+#     else:
+#         print("zero")
+# pos_neg()
+        
+'''cp sp'''
+def profit():
+    sp = int(input("enter sp"))
+    cp= int(input("enter cp"))
+    if sp > cp:
+        print("profit")
+    elif cp > sp:
+        print("loss")
+    else:
+        print("no profit")
+profit()
+        
