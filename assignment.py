@@ -107,6 +107,7 @@ print(f"total amount:{total}")'''
 #     else:
 #         print("zero")
 # pos_neg()
+
         
 '''cp sp'''
 def profit():
